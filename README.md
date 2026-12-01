@@ -4,7 +4,6 @@
 # profile.yml
 
 bio: "i build some tools"
-role: vibecoder
 
 about:
   - tech tinkerer
@@ -13,12 +12,12 @@ about:
 
 stack:
   main:
-    - Python
-    - HTML5 / CSS3
-    - Arduino
+    - python
+    - html5 / css3
+    - arduino
   tools:
-    - Git
-    - Figma
-    - VS Code
-    - PlatformIO
+    - git
+    - figma
+    - vs Code
+    - platformio
 ```
